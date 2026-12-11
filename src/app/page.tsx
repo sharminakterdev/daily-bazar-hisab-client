@@ -1,12 +1,19 @@
+import Header from "@/components/dashboard/header";
 
-import React from 'react';
-
-const page = () => {
+export default function Home() {
   return (
-    <div>
-      
-    </div>
-  );
-};
+    <main className="min-h-screen bg-orange-50/40">
+      <Header />
 
-export default page;
+      <div className="mx-auto max-w-7xl px-5 py-8">
+        <h2 className="text-2xl font-bold text-gray-900">
+          Welcome to Your Dashboard 👋
+        </h2>
+
+        <p className="mt-2 text-gray-500">
+          Manage your daily market expenses easily.
+        </p>
+      </div>
+    </main>
+  );
+}
